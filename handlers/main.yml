@@ -1,0 +1,7 @@
+---
+# handlers file for httpd
+    - name: Ensure apache is running
+      ansible.builtin.service:
+        name: httpd
+        state: started
+        enabled: true

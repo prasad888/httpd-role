@@ -1,0 +1,14 @@
+---
+# tasks file for httpd
+    - name: Install apache httpd
+      ansible.builtin.yum:
+        name: httpd
+        state: present
+
+    - name: Copy file with owner and permissions
+      ansible.builtin.copy:
+        src: files/index.html
+        dest: /var/www/html/index.html
+        owner: root
+        group: root
+        mode: '0644'
